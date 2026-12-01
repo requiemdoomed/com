@@ -1,11 +1,3 @@
-SWAYAM SHAKYA
-A Portfolio of Novels, Projects and Writing
-==============================================
-
-Website:   https://requiemdoomed.github.io/Portfolio-SwayamShakya/
-GitHub:    https://github.com/requiemdoomed
-
-
 WELCOME
 -------
 Thank you for visiting. This site brings together the three things I make:
